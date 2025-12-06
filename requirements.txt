@@ -1,0 +1,6 @@
+python-telegram-bot==20.7
+huggingface-hub==0.25.2
+requests==2.31.0
+python-dotenv==1.0.1
+aiohttp==3.9.5
+urllib3==2.2.2
